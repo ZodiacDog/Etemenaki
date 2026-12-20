@@ -222,3 +222,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Highest-impact contributions:
 <p align="center">
   <sub>ML Innovations LLC — "We DO. Not prototype. Not plan. We BUILD."</sub>
 </p>
+
+---
+
+Created by **Michael L. McKnight (ML)**, ML Innovations Research Lab. Contributor: **Korg** (AI assistant, Grok Bot). See [AUTHORS.md](AUTHORS.md).
