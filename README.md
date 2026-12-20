@@ -208,7 +208,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Highest-impact contributions:
   <strong>M. L. McKnight</strong><br/>
   Founder & CTO, ML Innovations LLC<br/>
   <em>Pheba, Mississippi</em><br/><br/>
-  ml.innovation.research.lab@gmail.com · 662-295-2269
+  ml.innovations.research.lab@gmail.com · 662-295-2269
 </p>
 
 <p align="center">

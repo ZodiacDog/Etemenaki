@@ -55,7 +55,7 @@ ML Innovations LLC — Pheba, Mississippi
   GitHub web upload had swapped LICENSE, the HTML app, CONTRIBUTING,
   CHANGELOG, and the project-summary document.
 - Clone URL now points at https://github.com/ZodiacDog/Etemenaki.git.
-- Contact email typo corrected to ml.innovation.research.lab@gmail.com
+- Contact email typo corrected to ml.innovations.research.lab@gmail.com
   (Pheba, Mississippi).
 - CSS claim updated to about 114 rules, matching a count of the
   stylesheet.

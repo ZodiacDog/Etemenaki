@@ -77,7 +77,7 @@ Be respectful, constructive, and focused on making ETEMENAKI better for learners
 
 ## Contact
 
-M. L. McKnight — ml.innovation.research.lab@gmail.com
+M. L. McKnight — ml.innovations.research.lab@gmail.com
 
 ---
 
